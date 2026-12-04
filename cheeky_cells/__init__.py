@@ -11,7 +11,7 @@ def _apply_config():
     cfg_path = pathlib.Path(__file__).parent / "cheeky_cells.cfg"
     
     if not cfg_path.is_file():
-        print("Not found, all behavior is now default..")
+        print("No cheeky_cells.cfg found (optional), using default settings.")
         return
 
     cfg = configparser.ConfigParser()
